@@ -8,6 +8,7 @@ import {
   Share2,
   SlidersHorizontal,
   Calculator,
+  Github,
   Menu,
   X,
 } from 'lucide-react';
@@ -504,11 +505,32 @@ export const LandingPage: React.FC = () => {
       </main>
 
       <footer className="bg-cream border-t border-beige">
-        <div className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <BrandMark compact />
-          <p className="text-sm text-brown-muted">
-            Every outing. Every expense. Fairly split.
-          </p>
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+            <BrandMark compact />
+            <span className="hidden sm:inline text-beige-dark" aria-hidden="true">·</span>
+            <p className="text-sm text-brown-muted">
+              Made with ❤️ by{' '}
+              <a
+                href="https://github.com/reck98"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-brown hover:text-burgundy underline underline-offset-4 transition-colors"
+              >
+                reck98
+              </a>
+            </p>
+          </div>
+
+          <a
+            href="https://github.com/reck98/TabTally"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-beige-dark text-sm font-medium text-brown hover:border-burgundy hover:text-burgundy transition-colors"
+          >
+            <Github className="w-4 h-4" />
+            Open source
+          </a>
         </div>
       </footer>
     </div>
