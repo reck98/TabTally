@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /outings
+Disallow: /settlements
+Disallow: /settings
+Disallow: /shared/
+
+Sitemap: https://tabtally.reck98.in/sitemap.xml
